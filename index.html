@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriImpacto | Nutrición Basada en Evidencia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Pequeño ajuste para desplazamiento suave */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 antialiased">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-black text-green-700 tracking-tighter">Nutri<span class="text-gray-800">Impacto</span>.</a>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-600 hover:text-green-600 font-medium transition">Inicio</a>
+                    <a href="#articulos" class="text-gray-600 hover:text-green-600 font-medium transition">Artículos</a>
+                    <a href="#categorias" class="text-gray-600 hover:text-green-600 font-medium transition">Categorías</a>
+                    <a href="#sobre-nosotros" class="text-gray-600 hover:text-green-600 font-medium transition">Sobre Nosotros</a>
+                </nav>
+                <div class="hidden md:flex items-center">
+                    <a href="#suscribirse" class="bg-green-600 hover:bg-green-700 text-white px-5 py-2.5 rounded-md font-bold transition shadow-md">Suscribirse gratis</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-white py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 pr-0 md:pr-12 text-center md:text-left">
+                <span class="text-sm font-bold tracking-wider text-green-600 uppercase">Nutrición basada en evidencia</span>
+                <h1 class="mt-3 text-4xl sm:text-5xl font-extrabold text-gray-900 leading-tight">
+                    Transforma tu salud con ciencia, <span class="text-green-600">no con mitos.</span>
+                </h1>
+                <p class="mt-5 text-lg text-gray-600 leading-relaxed">
+                    Descubre artículos profundos, guías prácticas y consejos de expertos para llevar una alimentación consciente y potenciar tu bienestar físico y mental.
+                </p>
+                <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#articulos" class="bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-md font-bold text-lg transition shadow-lg text-center">Leer el último artículo</a>
+                    <a href="#categorias" class="bg-gray-100 hover:bg-gray-200 text-gray-800 px-8 py-3 rounded-md font-bold text-lg transition text-center">Explorar temas</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0">
+                <div class="bg-gray-200 rounded-2xl h-80 sm:h-96 w-full flex items-center justify-center shadow-inner overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" alt="Workspace nutritivo" class="object-cover w-full h-full opacity-90">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900">Información clara en un mundo lleno de ruido</h2>
+            <p class="mt-4 max-w-2xl mx-auto text-gray-600">Olvídate de las dietas milagro. Desglosamos los estudios científicos más recientes en información fácil de digerir y aplicar en tu día a día.</p>
+            
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 mx-auto bg-green-100 rounded-full flex items-center justify-center text-green-600 text-2xl mb-6">
+                        <i class="fa-solid fa-microscope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Rigor Científico</h3>
+                    <p class="text-gray-600">Artículos respaldados por estudios clínicos y revisados por profesionales de la salud.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 mx-auto bg-green-100 rounded-full flex items-center justify-center text-green-600 text-2xl mb-6">
+                        <i class="fa-solid fa-avocado"></i> </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Aplicación Práctica</h3>
+                    <p class="text-gray-600">Consejos reales que se adaptan a tu ritmo, estilo de vida y presupuesto diario.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 mx-auto bg-green-100 rounded-full flex items-center justify-center text-green-600 text-2xl mb-6">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Salud Integral</h3>
+                    <p class="text-gray-600">Abordamos la nutrición desde la digestión y el rendimiento deportivo, hasta el bienestar emocional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="categorias" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-10 text-center">Explora nuestros contenidos</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <a href="#" class="group block bg-gray-50 rounded-lg overflow-hidden border border-gray-200 hover:border-green-500 transition">
+                    <div class="h-32 bg-gray-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=400&q=80" alt="Nutrición Deportiva" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-gray-900 group-hover:text-green-600 transition">Nutrición Deportiva</h3>
+                        <p class="text-sm text-gray-600 mt-2">Maximiza tu rendimiento y recuperación muscular.</p>
+                    </div>
+                </a>
+                <a href="#" class="group block bg-gray-50 rounded-lg overflow-hidden border border-gray-200 hover:border-green-500 transition">
+                    <div class="h-32 bg-gray-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=400&q=80" alt="Ciencia" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-gray-900 group-hover:text-green-600 transition">Ciencia y Alimentación</h3>
+                        <p class="text-sm text-gray-600 mt-2">Entiende cómo interactúan los nutrientes en tu cuerpo.</p>
+                    </div>
+                </a>
+                <a href="#" class="group block bg-gray-50 rounded-lg overflow-hidden border border-gray-200 hover:border-green-500 transition">
+                    <div class="h-32 bg-gray-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1498837167385-2856f7fac9ce?auto=format&fit=crop&w=400&q=80" alt="Recetas" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-gray-900 group-hover:text-green-600 transition">Recetas Inteligentes</h3>
+                        <p class="text-sm text-gray-600 mt-2">Platos deliciosos, rápidos y nutricionalmente balanceados.</p>
+                    </div>
+                </a>
+                <a href="#" class="group block bg-gray-50 rounded-lg overflow-hidden border border-gray-200 hover:border-green-500 transition">
+                    <div class="h-32 bg-gray-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&w=400&q=80" alt="Mitos" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-gray-900 group-hover:text-green-600 transition">Mitos Desmentidos</h3>
+                        <p class="text-sm text-gray-600 mt-2">La verdad detrás de las tendencias de internet.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="suscribirse" class="py-20 bg-green-800 relative overflow-hidden">
+        <div class="absolute top-0 right-0 -mt-20 -mr-20 w-80 h-80 bg-green-700 rounded-full opacity-50 blur-3xl"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">¿No sabes por dónde empezar? Te regalamos nuestra guía.</h2>
+            <p class="text-green-100 text-lg mb-8 max-w-2xl mx-auto">Únete a la comunidad de NutriImpacto y recibe directamente en tu correo nuestro eBook exclusivo: <strong>"Los 10 pilares de una alimentación antiinflamatoria"</strong>.</p>
+            
+            <form class="flex flex-col sm:flex-row gap-3 justify-center max-w-2xl mx-auto">
+                <input type="text" placeholder="Tu nombre" required class="px-5 py-3 rounded-md w-full sm:w-1/3 focus:outline-none focus:ring-2 focus:ring-green-400">
+                <input type="email" placeholder="Tu correo electrónico" required class="px-5 py-3 rounded-md w-full sm:w-1/3 focus:outline-none focus:ring-2 focus:ring-green-400">
+                <button type="submit" class="bg-yellow-500 hover:bg-yellow-400 text-gray-900 font-bold px-6 py-3 rounded-md transition w-full sm:w-auto shadow-lg">¡Quiero mi guía gratuita!</button>
+            </form>
+            <p class="mt-4 text-xs text-green-200"><i class="fa-solid fa-lock mr-1"></i> Cero spam. Solo nutrición de calidad en tu bandeja de entrada una vez a la semana.</p>
+        </div>
+    </section>
+
+    <section id="articulos" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-10 text-center">Lo más leído esta semana</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <article class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=600&q=80" alt="Ayuno intermitente" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-green-600 uppercase tracking-wide mb-2">Ciencia</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 leading-tight"><a href="#" class="hover:text-green-600 transition">Ayuno intermitente: ¿Qué dice realmente la ciencia en 2026?</a></h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-grow">Analizamos los últimos meta-estudios sobre la restricción calórica y sus efectos reales en la longevidad y pérdida de grasa.</p>
+                        <a href="#" class="text-green-600 font-bold text-sm hover:text-green-800 transition flex items-center">Leer artículo <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                    </div>
+                </article>
+
+                <article class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80" alt="Etiquetas nutricionales" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-green-600 uppercase tracking-wide mb-2">Guía Práctica</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 leading-tight"><a href="#" class="hover:text-green-600 transition">Guía definitiva para leer etiquetas nutricionales sin ser engañado.</a></h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-grow">Descubre los nombres ocultos del azúcar y aprende a identificar si un producto procesado realmente merece estar en tu despensa.</p>
+                        <a href="#" class="text-green-600 font-bold text-sm hover:text-green-800 transition flex items-center">Leer artículo <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                    </div>
+                </article>
+
+                <article class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=600&q=80" alt="Proteína" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-green-600 uppercase tracking-wide mb-2">Deporte</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 leading-tight"><a href="#" class="hover:text-green-600 transition">Proteína vegetal vs. animal: Mitos para ganar masa muscular.</a></h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-grow">¿Es necesario comer carne para la hipertrofia? Comparamos perfiles de aminoácidos y digestibilidad.</p>
+                        <a href="#" class="text-green-600 font-bold text-sm hover:text-green-800 transition flex items-center">Leer artículo <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="md:col-span-2">
+                <a href="#" class="text-2xl font-black text-white tracking-tighter mb-4 block">Nutri<span class="text-green-500">Impacto</span>.</a>
+                <p class="text-gray-400 text-sm max-w-sm">Nuestra misión es democratizar el acceso a información nutricional veraz, científica y aplicable para mejorar la calidad de vida de nuestra comunidad.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Enlaces Útiles</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-green-400 transition">Política de Privacidad</a></li>
+                    <li><a href="#" class="hover:text-green-400 transition">Términos y Condiciones</a></li>
+                    <li><a href="#" class="hover:text-green-400 transition">Política de Cookies</a></li>
+                    <li><a href="#" class="hover:text-green-400 transition">Trabaja con nosotros</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Síguenos</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-green-600 hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-green-600 hover:text-white transition"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-green-600 hover:text-white transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-green-600 hover:text-white transition"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-gray-800 text-center text-sm text-gray-500">
+            <p>&copy; 2026 NutriImpacto. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
